@@ -8,8 +8,23 @@
 
 </div>
 
-I'm a **developer and builder** passionate about machine learning, computer vision, robotics, and automotive engineering. I spend most of my time creating things that sit in between **software and hardware**.
+I'm a **builder** from Toronto heading into **Mechatronics Engineering**. I love robotics, computer vision, embedded systems and machine learning, and most of what I make sits somewhere between **software and hardware**. I drive and lead CAD for **FRC Team 2935**, run an assistive tech nonprofit, and build way too many projects in my bedroom workshop.
+
 ---
+
+## Recent Highlights
+
+* Founded **MNDX**, built 50+ assistive devices and delivered 40+ for free to people with disabilities across Canada
+* Co-founded **Hack the Rex**, Rexdale's first student hackathon, with 90+ students and 40+ projects
+* **Beginner Hack award** at Hack the North 2026 for Gestura
+* **TKS High Agency Fund** winner, $1,000 through a community vote, 2nd of the 5 winners out of 80 projects
+* **LUMA** featured in the Hack Club Stardance newsletter, picked out of thousands of projects from 119 countries
+* **FRC Team 2935** robot driver, back to back District Event Finalist and qualified for the 2025 FIRST World Championship
+* **MiniBot competitions**, 5 championships plus Innovation, Ingenuity, Judges and Autonomous Awards
+* **Sir Isaac Newton Physics Exam**, 94th of 2,274 worldwide
+* Selected for **QSYS** at the University of Waterloo's Institute for Quantum Computing
+* Student at **TKS Innovate**, focused on robotics
+
 
 ![Snake animation](https://raw.githubusercontent.com/Eben-Siyabalapitiya/Eben-Siyabalapitiya/output/dist/github-contribution-grid-snake-dark.svg)
 
@@ -53,30 +68,39 @@ I'm a **developer and builder** passionate about machine learning, computer visi
 ## What I Build
 I'm driven by the STEAM philosophy and love working across different disciplines. Most of my projects start as something I wanted to build, and many of them have turned into real, functioning systems.
 
-* Computer Vision & AI Systems — Real time object detection, tracking, and autonomous targeting
-* Robotics & Mechatronics — Custom robotic systems with hardware control and precision engineering
-* Machine Learning — Training models for specialized tasks like plant disease detection
-* Full-Stack Development — Bringing projects to life across the software stack
+* **Robotics & Mechatronics:** walking robots, robot arms and competition bots, designed, printed, wired and coded end to end
+* **Computer Vision & AI:** real time detection, tracking and voice controlled robots
+* **Machine Learning:** training models for things like plant disease detection and WiFi based motion tracking
+* **Full Stack:** websites and control panels that bring projects to life
 
 ---
 
 ## Featured Projects
 
-### MNDX - Makers N Devices
+### Momo
+A four legged robot spider that walks, talks and has a personality. It runs on a Raspberry Pi Zero W with 8 servos, shows 23 animated faces on a small TFT screen, and listens through a mic so you can actually have a conversation with it. One Gemini reply decides what Momo says, which face it makes and how it moves, all at the same time. It also has a web control panel from my phone for driving it, calibrating servos and rewriting its personality. Went through more failed leg prints (and two Raspberry Pis) than I can count before it took its first steps.
+**Tech:** Python, Raspberry Pi, Gemini API, Servos, TFT Display, 3D Printing
 
-A youth-led assistive tech nonprofit I co-founded and run. We build open source
-assistive devices and deliver them free to people with disabilities across Canada.
-Won a $4,225 grant through Makers Making Change by the Neil Squire Society, and
-we're currently mid-production on 8 Forest Hub control units plus a batch of 3D
-printed daily living aids. Everything from PCB ordering to soldering to delivery
-logistics runs through the club. Assistive tech is stupidly overpriced, so we
-just started building it ourselves.
+[![Website](https://img.shields.io/badge/Website-meetmomo.life-blueviolet?style=flat-square)](https://meetmomo.life/)
+[![Repo](https://img.shields.io/badge/GitHub-Momo-black?style=flat-square&logo=github)](https://github.com/Eben-Siyabalapitiya/Momo)
+
+### MNDX - Makers N Devices
+A youth led assistive tech nonprofit I founded through Makers Making Change by the Neil Squire Society. After winning a $4,225 grant, I recruited and trained 17 student volunteers to solder and assemble open source assistive devices. Together we built 50+ devices, from Forest Hub joystick mouse controllers on custom PCBs to 3D printed daily living aids, and delivered 40+ of them for free to people with disabilities across Canada. Assistive tech is stupidly overpriced, so we just started building it ourselves.
 
 [![Website](https://img.shields.io/badge/Website-projectmndx.org-blueviolet?style=flat-square)](https://projectmndx.org/)
 [![Instagram](https://img.shields.io/badge/Instagram-@projectmndx-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/projectmndx/)
 
+### Hack the Rex
+Rexdale's first student hackathon, which I co-founded with a friend after our first hackathon at Hack the North. It was a free one day event at my school where zero experience wasn't a reason to stay home. We won $1,000 from the TKS High Agency Fund through a community vote, brought on sponsors like MLH, GitHub Copilot and PCBWay, and over 90 students built 40+ projects. I also built the event site from scratch.
+
+[![Website](https://img.shields.io/badge/Website-hacktherex.com-blueviolet?style=flat-square)](https://hacktherex.com/)
+
+### Gestura
+Gesture controlled gaming gloves built in 36 hours at Hack the North 2026 with one teammate, and our first hackathon ever. Two IMUs and touch sensors on an ESP32 acting as a Bluetooth keyboard and mouse, so you tilt to walk, turn to look and swing your arm to attack. Survived a battery fire at 3am and won the **Beginner Hack award**.
+**Tech:** ESP32, IMUs, Bluetooth HID, C++
+
 ### LUMA
-A tiny desk robot I built that actually has a personality. Runs on an ESP32, shows animated eyes on a 1.8" TFT screen, and reacts to how you touch it. Also pulls live weather, keeps time, and has a calendar, basically just sitting on your desk chillin.
+A tiny desk robot I built that actually has a personality. Runs on an ESP32, shows animated eyes on a 1.8" TFT screen, and reacts to how you touch it. Also pulls live weather, keeps time, and has a calendar, basically just sitting on your desk chillin. Built for the Hack Club Stardance Challenge and featured in their weekly newsletter.
 **Tech:** ESP32 S3, C++, LVGL, Embedded, Open Source
 
 ![Hackatime](https://hackatime.hackclub.com/api/v1/badge/U0B9GR7TPKK/Eben-Siyabalapitiya/LUMA)
@@ -93,18 +117,14 @@ A real time sign language recognition system that uses a webcam to detect hand g
 
 ![Hackatime](https://hackatime.hackclub.com/api/v1/badge/U0B9GR7TPKK/Eben-Siyabalapitiya/Sign-language-translator)
 
-### Robotic Arm
-A custom built robotic arm controlled with N20 motors and an ESP32, featuring a 16 to 32 tooth gear ratio on the base for precise rotation.
-**Tech:** Robotics, ESP32, Arduino, N20 Motors, CAD, 3D Printing
-
 There's a lot more on my [portfolio](https://ebensiyabalapitiya.site/projects), these are just a few I'm proud of.
 
 ## Always Learning
 
 - Advanced autonomous systems
 - Embedded AI on edge devices
-- Next gen robotics frameworks
-- Automotive systems & controls
+- Designing for manufacturing and automation
+- Assistive technology
 
 
 ---
