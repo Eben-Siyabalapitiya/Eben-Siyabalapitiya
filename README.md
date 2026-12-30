@@ -146,5 +146,7 @@ There's a lot more on my [portfolio](https://ebensiyabalapitiya.site/projects), 
 
 *Explore my repositories to see what I'm building. Feel free to reach out if you want to collaborate on robotics, CV, ML, or any STEAM project!*
 
+<sub>All projects designed, built and coded by Eben Siyabalapitiya</sub>
+
 
 </div>
