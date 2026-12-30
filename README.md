@@ -103,13 +103,17 @@ A real time sign language recognition system that uses a webcam to detect hand g
 
 ![Hackatime](https://hackatime.hackclub.com/api/v1/badge/U0B9GR7TPKK/Eben-Siyabalapitiya/Sign-language-translator)
 
-## Websites I've Built
+## Check Them Out
 
-* [ebensiyabalapitiya.site](https://ebensiyabalapitiya.site/) - my portfolio
-* [meetmomo.life](https://meetmomo.life/) - Momo the robot spider
-* [projectmndx.org](https://projectmndx.org/) - MNDX nonprofit
-* [hacktherex.com](https://hacktherex.com/) - Hack the Rex hackathon
-* [tendril-arm.vercel.app](https://tendril-arm.vercel.app/) - Tendril, a 3D printed spiral robot arm
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-ebensiyabalapitiya.site-blueviolet?style=for-the-badge)](https://ebensiyabalapitiya.site/)
+[![Momo](https://img.shields.io/badge/Momo-meetmomo.life-blueviolet?style=for-the-badge)](https://meetmomo.life/)
+[![MNDX](https://img.shields.io/badge/MNDX-projectmndx.org-blueviolet?style=for-the-badge)](https://projectmndx.org/)
+[![Hack the Rex](https://img.shields.io/badge/Hack%20the%20Rex-hacktherex.com-blueviolet?style=for-the-badge)](https://hacktherex.com/)
+[![Tendril](https://img.shields.io/badge/Tendril-tendril--arm.vercel.app-blueviolet?style=for-the-badge)](https://tendril-arm.vercel.app/)
+
+</div>
 
 There's a lot more on my [portfolio](https://ebensiyabalapitiya.site/projects), these are just a few I'm proud of.
 
