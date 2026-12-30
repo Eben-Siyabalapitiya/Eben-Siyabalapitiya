@@ -81,6 +81,10 @@ Rexdale's first student hackathon, which I co-founded with a friend after our fi
 
 [![Website](https://img.shields.io/badge/Website-hacktherex.com-blueviolet?style=flat-square)](https://hacktherex.com/)
 
+### Gestura
+Gesture controlled gaming gloves built in 36 hours at Hack the North 2026 with one teammate. Two IMUs and touch sensors on an ESP32 act as a Bluetooth keyboard and mouse, so you tilt to walk, turn to look and swing your arm to attack.
+**Tech:** ESP32, IMUs, Bluetooth HID, C++
+
 ### LUMA
 A tiny desk robot I built that actually has a personality. Runs on an ESP32, shows animated eyes on a 1.8" TFT screen, and reacts to how you touch it. Also pulls live weather, keeps time, and has a calendar, basically just sitting on your desk chillin.
 **Tech:** ESP32 S3, C++, LVGL, Embedded, Open Source
