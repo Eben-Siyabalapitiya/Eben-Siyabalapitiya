@@ -8,23 +8,9 @@
 
 </div>
 
-I'm a **builder** from Toronto heading into **Mechatronics Engineering**. I love robotics, computer vision, embedded systems and machine learning, and most of what I make sits somewhere between **software and hardware**. I drive and lead CAD for **FRC Team 2935**, run an assistive tech nonprofit, and build way too many projects in my bedroom workshop.
+I'm a **builder** from Toronto heading into **Mechatronics Engineering**. I love robotics, computer vision, embedded systems and machine learning, and most of what I make sits somewhere between **software and hardware**. I'm on **FRC Team 2935** and run an assistive tech nonprofit.
 
 ---
-
-## Recent Highlights
-
-* Founded **MNDX**, built 50+ assistive devices and delivered 40+ for free to people with disabilities across Canada
-* Co-founded **Hack the Rex**, Rexdale's first student hackathon, with 90+ students and 40+ projects
-* **Beginner Hack award** at Hack the North 2026 for Gestura
-* **TKS High Agency Fund** winner, $1,000 through a community vote, 2nd of the 5 winners out of 80 projects
-* **LUMA** featured in the Hack Club Stardance newsletter, picked out of thousands of projects from 119 countries
-* **FRC Team 2935** robot driver, back to back District Event Finalist and qualified for the 2025 FIRST World Championship
-* **MiniBot competitions**, 5 championships plus Innovation, Ingenuity, Judges and Autonomous Awards
-* **Sir Isaac Newton Physics Exam**, 94th of 2,274 worldwide
-* Selected for **QSYS** at the University of Waterloo's Institute for Quantum Computing
-* Student at **TKS Innovate**, focused on robotics
-
 
 ![Snake animation](https://raw.githubusercontent.com/Eben-Siyabalapitiya/Eben-Siyabalapitiya/output/dist/github-contribution-grid-snake-dark.svg)
 
@@ -85,22 +71,18 @@ A four legged robot spider that walks, talks and has a personality. It runs on a
 [![Repo](https://img.shields.io/badge/GitHub-Momo-black?style=flat-square&logo=github)](https://github.com/Eben-Siyabalapitiya/Momo)
 
 ### MNDX - Makers N Devices
-A youth led assistive tech nonprofit I founded through Makers Making Change by the Neil Squire Society. After winning a $4,225 grant, I recruited and trained 17 student volunteers to solder and assemble open source assistive devices. Together we built 50+ devices, from Forest Hub joystick mouse controllers on custom PCBs to 3D printed daily living aids, and delivered 40+ of them for free to people with disabilities across Canada. Assistive tech is stupidly overpriced, so we just started building it ourselves.
+A youth led assistive tech nonprofit I founded through Makers Making Change by the Neil Squire Society. I recruited and trained 17 student volunteers to solder and assemble open source assistive devices. Together we built 50+ devices, from Forest Hub joystick mouse controllers on custom PCBs to 3D printed daily living aids, and delivered 40+ of them for free to people with disabilities across Canada. Assistive tech is stupidly overpriced, so we just started building it ourselves.
 
 [![Website](https://img.shields.io/badge/Website-projectmndx.org-blueviolet?style=flat-square)](https://projectmndx.org/)
 [![Instagram](https://img.shields.io/badge/Instagram-@projectmndx-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/projectmndx/)
 
 ### Hack the Rex
-Rexdale's first student hackathon, which I co-founded with a friend after our first hackathon at Hack the North. It was a free one day event at my school where zero experience wasn't a reason to stay home. We won $1,000 from the TKS High Agency Fund through a community vote, brought on sponsors like MLH, GitHub Copilot and PCBWay, and over 90 students built 40+ projects. I also built the event site from scratch.
+Rexdale's first student hackathon, which I co-founded with a friend after our first hackathon at Hack the North. It was a free one day event at my school where zero experience wasn't a reason to stay home. Over 90 students showed up and built 40+ projects. I also built the event site from scratch.
 
 [![Website](https://img.shields.io/badge/Website-hacktherex.com-blueviolet?style=flat-square)](https://hacktherex.com/)
 
-### Gestura
-Gesture controlled gaming gloves built in 36 hours at Hack the North 2026 with one teammate, and our first hackathon ever. Two IMUs and touch sensors on an ESP32 acting as a Bluetooth keyboard and mouse, so you tilt to walk, turn to look and swing your arm to attack. Survived a battery fire at 3am and won the **Beginner Hack award**.
-**Tech:** ESP32, IMUs, Bluetooth HID, C++
-
 ### LUMA
-A tiny desk robot I built that actually has a personality. Runs on an ESP32, shows animated eyes on a 1.8" TFT screen, and reacts to how you touch it. Also pulls live weather, keeps time, and has a calendar, basically just sitting on your desk chillin. Built for the Hack Club Stardance Challenge and featured in their weekly newsletter.
+A tiny desk robot I built that actually has a personality. Runs on an ESP32, shows animated eyes on a 1.8" TFT screen, and reacts to how you touch it. Also pulls live weather, keeps time, and has a calendar, basically just sitting on your desk chillin.
 **Tech:** ESP32 S3, C++, LVGL, Embedded, Open Source
 
 ![Hackatime](https://hackatime.hackclub.com/api/v1/badge/U0B9GR7TPKK/Eben-Siyabalapitiya/LUMA)
@@ -116,6 +98,14 @@ A real time sign language recognition system that uses a webcam to detect hand g
 **Tech:** Python, TensorFlow, MediaPipe, OpenCV, Computer Vision
 
 ![Hackatime](https://hackatime.hackclub.com/api/v1/badge/U0B9GR7TPKK/Eben-Siyabalapitiya/Sign-language-translator)
+
+## Websites I've Built
+
+* [ebensiyabalapitiya.site](https://ebensiyabalapitiya.site/) - my portfolio
+* [meetmomo.life](https://meetmomo.life/) - Momo the robot spider
+* [projectmndx.org](https://projectmndx.org/) - MNDX nonprofit
+* [hacktherex.com](https://hacktherex.com/) - Hack the Rex hackathon
+* [tendril-arm.vercel.app](https://tendril-arm.vercel.app/) - Tendril, a 3D printed spiral robot arm
 
 There's a lot more on my [portfolio](https://ebensiyabalapitiya.site/projects), these are just a few I'm proud of.
 
